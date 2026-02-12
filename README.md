@@ -7,8 +7,7 @@ A minimal full-stack demo that takes a simulated clinic phone call transcript (p
 - One-sentence `summary`
 - `urgency` (`low|medium|high`) with a small keyword-based safety override
 
-<!-- Screenshot placeholder (attach image here) -->
-<!-- <img width="..." height="..." alt="UI screenshot" src="..." /> -->
+<img width="1131" height="707" alt="image" src="https://github.com/user-attachments/assets/b43daed7-1287-4a81-a219-d79dc7adcc99" />
 
 ## Key files (start here)
 
@@ -144,6 +143,3 @@ npm run build -w apps/api
 npm run build -w apps/web
 ```
 
-## Images
-
-<!-- Add extra images/diagrams here as needed -->
