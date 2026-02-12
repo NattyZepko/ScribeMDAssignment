@@ -11,7 +11,8 @@ A minimal full-stack demo that takes a simulated clinic phone call transcript (p
 
 ## Development process video
 
-[https://youtu.be/4zesbNO80Pw](https://www.youtube.com/watch?v=4zesbNO80Pw)
+> Click the image to watch how it was developed!
+> [![Development process video (YouTube)](https://img.youtube.com/vi/4zesbNO80Pw/maxresdefault.jpg)](https://www.youtube.com/watch?v=4zesbNO80Pw)
 
 ## Key files (start here)
 
