@@ -9,6 +9,10 @@ A minimal full-stack demo that takes a simulated clinic phone call transcript (p
 
 <img width="1131" height="707" alt="image" src="https://github.com/user-attachments/assets/b43daed7-1287-4a81-a219-d79dc7adcc99" />
 
+## Development process video
+
+[https://youtu.be/4zesbNO80Pw](https://www.youtube.com/watch?v=4zesbNO80Pw)
+
 ## Key files (start here)
 
 These are the most important files to understand the project quickly:
