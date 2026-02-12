@@ -13,14 +13,14 @@ A minimal full-stack demo that takes a simulated clinic phone call transcript (p
 
 These are the most important files to understand the project quickly:
 
-- Web app entry point (mounts React): `apps/web/src/main.tsx`
-- Web UI + request flow: `apps/web/src/App.tsx`
-- Web → API call wrapper: `apps/web/src/lib/api.ts`
-- API server entry point: `apps/api/src/server.ts`
-- Parse endpoint + input validation + urgency override: `apps/api/src/routes/parse.ts`
-- LLM provider routing (Gemini primary, OpenAI fallback) + JSON repair: `apps/api/src/services/llm/llmClient.ts`
-- Output schema (Zod): `apps/api/src/services/llm/schema.ts`
-- Emergency keyword detection + normalization helpers: `apps/api/src/utils/normalize.ts`
+- Web app entry point (mounts React): [ScribeMDAssignment/apps/web/src/main.tsx](https://github.com/NattyZepko/ScribeMDAssignment/blob/main/apps/web/src/main.tsx)
+- Web UI + request flow: [ScribeMDAssignment/apps/web/src/App.tsx](https://github.com/NattyZepko/ScribeMDAssignment/blob/main/apps/web/src/App.tsx)
+- Web → API call wrapper: [ScribeMDAssignment/apps/web/src/lib/api.ts](https://github.com/NattyZepko/ScribeMDAssignment/blob/main/apps/web/src/lib/api.ts)
+- API server entry point: [ScribeMDAssignment/apps/api/src/server.ts](https://github.com/NattyZepko/ScribeMDAssignment/blob/main/apps/api/src/server.ts)
+- Parse endpoint + input validation + urgency override: [ScribeMDAssignment/apps/api/src/routes/parse.ts](https://github.com/NattyZepko/ScribeMDAssignment/blob/main/apps/api/src/routes/parse.ts)
+- LLM provider routing (Gemini primary, OpenAI fallback) + JSON repair: [ScribeMDAssignment/apps/api/src/services/llm/llmClient.ts](https://github.com/NattyZepko/ScribeMDAssignment/blob/main/apps/api/src/services/llm/llmClient.ts)
+- Output schema (Zod): [ScribeMDAssignment/apps/api/src/services/llm/schema.ts](https://github.com/NattyZepko/ScribeMDAssignment/blob/main/apps/api/src/services/llm/schema.ts)
+- Emergency keyword detection + normalization helpers: [ScribeMDAssignment/apps/api/src/utils/normalize.ts](https://github.com/NattyZepko/ScribeMDAssignment/blob/main/apps/api/src/utils/normalize.ts)
 
 ## Tech stack
 
@@ -83,7 +83,7 @@ Response shape:
 
 ### API env (required)
 
-Create `apps/api/.env` based on `apps/api/.env.example`.
+Create `apps/api/.env` based on [ScribeMDAssignment/apps/api/.env.example](https://github.com/NattyZepko/ScribeMDAssignment/blob/main/apps/api/.env.example).
 
 Required:
 
@@ -142,4 +142,3 @@ Build web + api packages individually:
 npm run build -w apps/api
 npm run build -w apps/web
 ```
-
